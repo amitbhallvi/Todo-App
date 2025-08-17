@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* height: 100vh; */
+
+}
+
+.container {
+    width:500px;
+    height: auto;
+    padding: 20px;
+    background-color: #6dacba;
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+    margin-top: 200px;
+}
+.form-inline{
+    width: 530px;
+    height: auto;
+    display: flex;
+    gap: 20px;
+}
+.form-control{
+    padding: 4%;
+}
+.card{
+    width: 1320px;
+    height: auto;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    /* margin-bottom: 300px; */
+    
+}
+.list-group{
+    width: 100wh;
+    height: auto;
+        display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 550px;
+
+}
+.list-group-item{
+        width: 550px;
+        margin: 0px 2px;
+}
+.btn{
+    float: inline-end;
+}
